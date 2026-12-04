@@ -45,13 +45,18 @@
   <main id="work">
     <h2 class="section-title">대표 프로젝트</h2>
 
-    <article class="project" data-name="maribot-core" data-accent="#4f7a6a">
+    <article class="project" data-name="마리봇" data-accent="#4f7a6a">
       <div class="text">
-        <p class="meta">01 · 운영 중</p>
-        <h3>maribot-core</h3>
-        <p>실제 서버에서 운영 중인 디스코드 경제 봇(지갑·송금·주식·복권)의 코드 예시본. 돈이 오가는 경로마다 저장 안전장치와 테스트를 붙였습니다.</p>
-        <p class="stack">Python · pytest</p>
-        <a class="go" href="https://github.com/10000sun/maribot-core" target="_blank" rel="noopener">GitHub에서 보기 ↗</a>
+        <p class="meta">01 · 운영 · 체험 · 납품</p>
+        <h3>마리봇 <small>디스코드 봇</small></h3>
+        <p>실제 서버에서 운영 중인 디스코드 경제 봇(지갑·송금·주식·복권). 돈이 오가는 경로마다 저장 안전장치와 테스트를 붙였고, 디스코드 없이 브라우저에서 바로 써 볼 수 있는 시연 사이트도 만들었습니다. 같은 구조를 모듈 단위 봇 프레임워크로 정리해 주문제작·납품하고 있습니다.</p>
+        <p class="stack">Python · discord.py · pytest · Node.js</p>
+        <p class="go-list">
+          <a class="go" href="https://10000sun.github.io/maribot-demo/" target="_blank" rel="noopener">직접 써 보기 ↗</a>
+          <a class="go" href="https://github.com/10000sun/maribot-core" target="_blank" rel="noopener">코드 예시 ↗</a>
+          <a class="go" href="mailto:lws302@naver.com">납품 문의 →</a>
+        </p>
+        <p class="note">납품용 모듈 프레임워크(bot-module)는 비공개이며 문의 시 안내해 드립니다.</p>
       </div>
       <div class="scene chat" aria-hidden="true">
         <p class="msg user"><b>우승</b>/송금 @마리 5,000</p>
@@ -63,31 +68,13 @@
           <div class="embed"><strong>매수 체결</strong><span>마리전자 3주 · ₩8,700</span></div>
         </div>
         <p class="pass">✓ 42 passed · 저장 실패 시 되돌림 테스트 포함</p>
-      </div>
-    </article>
-
-    <article class="project" data-name="maribot-demo" data-accent="#4d6a8a">
-      <div class="text">
-        <p class="meta">02 · 직접 체험</p>
-        <h3>maribot-demo</h3>
-        <p>마리봇을 디스코드에 들어가지 않고 브라우저에서 직접 써 볼 수 있는 시연 사이트.</p>
-        <p class="stack">Node.js · Express</p>
-        <a class="go" href="https://10000sun.github.io/maribot-demo/" target="_blank" rel="noopener">직접 써 보기 ↗</a>
-      </div>
-      <div class="scene browser" aria-hidden="true">
-        <div class="bar"><i></i><i></i><i></i><span>10000sun.github.io/maribot-demo</span></div>
-        <div class="body">
-          <p class="msg bot"><b>마리봇</b>안녕하세요! 명령어를 입력해 보세요.</p>
-          <p class="msg user"><b>나</b>/출석</p>
-          <p class="msg bot"><b>마리봇</b>출석 완료 · 보상 ₩1,000</p>
-          <p class="input">/<span class="typing">복권 구매</span><span class="caret"></span></p>
-        </div>
+        <p class="mods">납품 모듈 <span>경제</span><span>레벨</span><span>음악</span><span>로그</span></p>
       </div>
     </article>
 
     <article class="project" data-name="evas-memo" data-accent="#8a6a4d">
       <div class="text">
-        <p class="meta">03 · 실시간 공동 편집</p>
+        <p class="meta">02 · 실시간 공동 편집</p>
         <h3>evas-memo</h3>
         <p>여러 명이 동시에 고치는 실시간 공동 편집 메모 웹앱. 마크다운, 폴더, @ 태그를 지원합니다.</p>
         <p class="stack">Python · FastAPI</p>
@@ -105,28 +92,11 @@
       </div>
     </article>
 
-    <h2 class="section-title">납품·판매</h2>
-
-    <article class="project" data-name="bot-module" data-accent="#6a5d8a">
-      <div class="text">
-        <p class="meta">04 · 비공개</p>
-        <h3>bot-module</h3>
-        <p>주문제작·판매용 모듈형 디스코드 봇 프레임워크. 기능을 모듈 단위로 골라 담아 납품하고, CI로 검증합니다. 소스는 비공개이며 문의 시 안내해 드립니다.</p>
-        <p class="stack">Python · discord.py</p>
-        <a class="go" href="mailto:lws302@naver.com">문의하기 →</a>
-      </div>
-      <div class="scene modules" aria-hidden="true">
-        <p class="title">주문서 · 모듈 선택</p>
-        <ul><li class="on">경제</li><li class="on">레벨</li><li>티켓</li><li class="on">음악</li><li>인증</li><li class="on">로그</li></ul>
-        <p class="ci">CI <span>● build</span><span>● test</span><span>● package</span></p>
-      </div>
-    </article>
-
     <h2 class="section-title">그 외 프로젝트</h2>
 
     <article class="project" data-name="dinnerpad" data-accent="#7a6a3d">
       <div class="text">
-        <p class="meta">05 · Windows 앱</p>
+        <p class="meta">03 · Windows 앱</p>
         <h3>dinnerpad</h3>
         <p>인터넷 없이 쓰는 PC용 런치패드 사운드보드. 전역 단축키와 Windows 설치 파일 배포.</p>
         <p class="stack">JavaScript · Windows</p>
@@ -139,7 +109,7 @@
 
     <article class="project" data-name="walkytalky" data-accent="#3d7a6a">
       <div class="text">
-        <p class="meta">06 · 모바일 앱</p>
+        <p class="meta">04 · 모바일 앱</p>
         <h3>walkytalky</h3>
         <p>산책 시간을 입력하면 현재 위치에서 왕복 산책 경로를 만들어 주는 모바일 앱.</p>
         <p class="stack">TypeScript · React Native</p>
@@ -157,7 +127,7 @@
 
     <article class="project" data-name="napolitan-game" data-accent="#5d5d6a">
       <div class="text">
-        <p class="meta">07 · 웹 게임</p>
+        <p class="meta">05 · 웹 게임</p>
         <h3>napolitan-game</h3>
         <p>나폴리탄 괴담을 옮긴 웹 게임. 누구나 fork 해서 Cloudflare 무료 플랜으로 자기 방을 띄울 수 있습니다.</p>
         <p class="stack">JavaScript · Cloudflare</p>
@@ -173,7 +143,7 @@
 
     <article class="project" data-name="bike-accident" data-accent="#8a5d4d">
       <div class="text">
-        <p class="meta">08 · 2023 · 첫 공개 프로젝트</p>
+        <p class="meta">06 · 2023 · 첫 공개 프로젝트</p>
         <h3>bike-accident</h3>
         <p>공공데이터 API로 자전거 사고 다발 지역을 지역별로 보여주는 사이트.</p>
         <p class="stack">JavaScript · 공공데이터</p>

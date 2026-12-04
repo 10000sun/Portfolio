@@ -45,6 +45,10 @@ main,.stack-section{max-width:1040px;margin:0 auto;padding:0 28px}
 .project.active h3{color:var(--accent)}
 .project p{color:var(--sub)}
 .project .stack{margin-top:14px;font-size:.9rem;color:var(--ink)}
+.project h3 small{font-size:.45em;color:var(--sub);font-weight:600;margin-left:6px}
+.go-list{display:flex;flex-wrap:wrap;gap:6px 22px}.go-list .go{margin-top:16px}
+.note{margin-top:14px;font-size:.85rem}
+.mods{margin-top:10px;font-size:.8rem;color:var(--sub)}.mods span{display:inline-block;margin-left:6px;padding:1px 8px;border:1px solid var(--accent);border-radius:99px;color:var(--ink)}
 .go{display:inline-block;margin-top:22px;text-decoration:none;font-weight:600;border-bottom:2px solid var(--accent);padding-bottom:2px;transition:border-color .5s}
 
 /* 들어올 때 한 번만 올라옴 */
