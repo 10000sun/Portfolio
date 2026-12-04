@@ -72,13 +72,33 @@
       </div>
     </article>
 
-    <article class="project" data-name="evas-memo" data-accent="#8a6a4d">
+    <article class="project" data-name="캘모니스" data-accent="#4d6a8a">
       <div class="text">
-        <p class="meta">02 · 실시간 공동 편집</p>
-        <h3>evas-memo</h3>
-        <p>여러 명이 동시에 고치는 실시간 공동 편집 메모 웹앱. 마크다운, 폴더, @ 태그를 지원합니다.</p>
-        <p class="stack">Python · FastAPI</p>
-        <a class="go" href="https://github.com/10000sun/evas-memo" target="_blank" rel="noopener">GitHub에서 보기 ↗</a>
+        <p class="meta">02 · 웹 · Android</p>
+        <h3>캘모니스 <small>calmonis</small></h3>
+        <p>혼자 쓰다가 필요할 때 6자리 코드로 함께 쓰는 캘린더와 메모. 개인 일정은 로그인 없이 폰 안에만 저장하고, 협업마다 공동 일정·메모·분류·활동 기록을 따로 공유합니다. 서버 백업과 알림까지 갖춘 웹앱이자 안드로이드 앱입니다.</p>
+        <p class="stack">Python · FastAPI · Capacitor · Docker</p>
+        <p class="note">소스 비공개 · 문의 시 시연해 드립니다.</p>
+      </div>
+      <div class="scene cal" aria-hidden="true">
+        <p class="cal-head"><b>12월</b><span class="mode">내 일정 · 협업: 스터디</span></p>
+        <div class="days"><i>일</i><i>월</i><i>화</i><i>수</i><i>목</i><i>금</i><i>토</i>
+          <span></span><span>1</span><span>2</span><span class="d">3</span><span class="d s">4</span><span>5</span><span>6</span>
+          <span>7</span><span class="d">8</span><span>9</span><span>10</span><span class="d s">11</span><span>12</span><span>13</span></div>
+        <p class="ev"><span class="dot"></span>4일 · 발표 준비 <em>공동</em></p>
+        <p class="ev"><span class="dot me"></span>8일 · 병원 <em>개인</em></p>
+        <p class="join">참가 코드 <b>482 913</b></p>
+      </div>
+    </article>
+
+    <article class="project" data-name="에바스 메모·캘린더" data-accent="#8a6a4d">
+      <div class="text">
+        <p class="meta">03 · 팀 도구 2종</p>
+        <h3>에바스 메모·캘린더</h3>
+        <p>팀이 함께 쓰는 메모와 캘린더. 메모는 여러 명이 동시에 고치는 실시간 공동 편집(마크다운·폴더·@ 태그), 캘린더는 디스코드 로그인과 범주별 색, 웹에서 편집 권한을 관리하며 두 앱이 서로 연동됩니다.</p>
+        <p class="stack">Python · FastAPI · Discord OAuth</p>
+        <a class="go" href="https://github.com/10000sun/evas-memo" target="_blank" rel="noopener">메모 코드 ↗</a>
+        <p class="note">캘린더 소스는 비공개입니다.</p>
       </div>
       <div class="scene editor" aria-hidden="true">
         <div class="tree"><p>📁 회의</p><p class="on">📄 12월 계획</p><p>📄 할 일</p><p>📁 아이디어</p></div>
@@ -87,29 +107,85 @@
           <p>- 배포 일정 확정 <span class="tag">@우승</span></p>
           <p>- 디자인 검토<span class="cursor a" data-n="민지"></span></p>
           <p>- 테스트 정리<span class="cursor b" data-n="우승"></span></p>
-          <p class="dim">2명이 함께 편집 중</p>
+          <p class="dim">2명이 함께 편집 중 · 📅 캘린더 12/8 일정과 연결됨</p>
         </div>
+      </div>
+    </article>
+
+    <article class="project" data-name="petpet" data-accent="#8a5d6a">
+      <div class="text">
+        <p class="meta">04 · Android · 토스 미니앱</p>
+        <h3>petpet</h3>
+        <p>“쓰다듬기”를 두 가지로 만들었습니다. 안드로이드 앱은 petpet 모드에서 홈 화면 앱 아이콘을 누르면 손이 쓰다듬는 애니메이션이 나오고, 토스 미니앱은 고양이를 쓰다듬어 코인을 모아 간식·모자·배경을 사 키우는 게임입니다. 인앱 결제·광고·리더보드까지 붙였습니다.</p>
+        <p class="stack">Kotlin · 접근성 서비스 · AdMob · JavaScript(앱인토스)</p>
+        <p class="go-list">
+          <a class="go" href="https://github.com/10000sun/petpetapp" target="_blank" rel="noopener">안드로이드 앱 ↗</a>
+          <a class="go" href="https://github.com/10000sun/petpetcattoss" target="_blank" rel="noopener">토스 미니앱 ↗</a>
+        </p>
+      </div>
+      <div class="scene pet" aria-hidden="true">
+        <div class="cat"><span class="face">😺</span><span class="paw">🖐️</span></div>
+        <p class="count">오늘 <b>128</b>번 쓰다듬음</p>
+        <div class="gauge"><span>배고픔</span><i style="--v:.7"></i></div>
+        <div class="gauge"><span>기분</span><i style="--v:.9"></i></div>
       </div>
     </article>
 
     <h2 class="section-title">그 외 프로젝트</h2>
 
-    <article class="project" data-name="dinnerpad" data-accent="#7a6a3d">
+    <article class="project" data-name="투두데이 캘린더" data-accent="#5d7a4d">
       <div class="text">
-        <p class="meta">03 · Windows 앱</p>
-        <h3>dinnerpad</h3>
-        <p>인터넷 없이 쓰는 PC용 런치패드 사운드보드. 전역 단축키와 Windows 설치 파일 배포.</p>
-        <p class="stack">JavaScript · Windows</p>
-        <a class="go" href="https://github.com/10000sun/dinnerpad" target="_blank" rel="noopener">GitHub에서 보기 ↗</a>
+        <p class="meta">05 · Android</p>
+        <h3>투두데이 캘린더</h3>
+        <p>달력과 일별 할 일, D-day를 한 앱에. 반복 일정과 정시 알림, 홈 화면 위젯 2종과 잠금화면 고정 알림을 지원하고 한국 공휴일을 자동으로 받아 표시합니다.</p>
+        <p class="stack">Kotlin · Jetpack Compose · Room</p>
+        <p class="go-list">
+          <a class="go" href="https://github.com/10000sun/todo-day-calendar" target="_blank" rel="noopener">GitHub에서 보기 ↗</a>
+        </p>
       </div>
-      <div class="scene pad" aria-hidden="true">
-        <div class="grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="scene widget" aria-hidden="true">
+        <div class="w"><p class="wd">12월 4일 (금) · 3°</p>
+          <p class="todo done">☑ 장보기</p><p class="todo">☐ 과제 제출 21:00</p><p class="todo">☐ 운동</p>
+          <p class="dday">제주 여행 <b>D-12</b></p></div>
+      </div>
+    </article>
+
+    <article class="project" data-name="디스코드 배구" data-accent="#6a5d8a">
+      <div class="text">
+        <p class="meta">06 · 실시간 대전 게임</p>
+        <h3>디스코드 배구</h3>
+        <p>디스코드에서 /배구로 방을 열고 브라우저로 즐기는 2인 대전 배구. 서버는 입력 순서만 확정하고 모든 화면이 같은 결정론적 물리를 돌리는 락스텝 구조로, 관전·재접속·서버별 Elo 랭킹을 지원합니다.</p>
+        <p class="stack">TypeScript · Vite · Python · WebSocket · Docker</p>
+        <p class="note">저장소 비공개 · 지인 서버에서만 운영합니다.</p>
+      </div>
+      <div class="scene court" aria-hidden="true">
+        <svg viewBox="0 0 240 150"><path class="floor" d="M0 140H240"/><path class="net" d="M120 140V90"/>
+          <path class="arc" d="M40 110Q120 0 200 110"/><circle class="ball" r="7"><animateMotion dur="2.4s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1" path="M40 110Q120 0 200 110"/></circle></svg>
+        <p class="score"><span>우승 <b>11</b></span><span>Elo 1,284 ▲12</span><span><b>9</b> 민수</span></p>
+      </div>
+    </article>
+
+    <article class="project" data-name="에바 수능 채점기" data-accent="#7a6a3d">
+      <div class="text">
+        <p class="meta">07 · 웹 · Cloudflare</p>
+        <h3>에바 수능 채점기</h3>
+        <p>답을 입력하면 바로 채점하고, 접속한 모든 사람이 같은 데이터를 보는 수능 채점 웹앱. 로그인 없이 Cloudflare Workers와 D1로 동작하고 엑셀로 내보낼 수 있습니다.</p>
+        <p class="stack">JavaScript · Cloudflare Workers · D1</p>
+        <p class="go-list">
+          <a class="go" href="https://github.com/10000sun/grading-program" target="_blank" rel="noopener">GitHub에서 보기 ↗</a>
+        </p>
+      </div>
+      <div class="scene grade" aria-hidden="true">
+        <p class="sync">🟢 서버 연동</p>
+        <table><tr><th>과목</th><th>원점수</th><th>등급</th></tr>
+          <tr><td>국어</td><td>92</td><td>1</td></tr><tr><td>수학</td><td>84</td><td>2</td></tr><tr><td>영어</td><td>91</td><td>1</td></tr></table>
+        <p class="xls">⬇ 엑셀로 내보내기</p>
       </div>
     </article>
 
     <article class="project" data-name="walkytalky" data-accent="#3d7a6a">
       <div class="text">
-        <p class="meta">04 · 모바일 앱</p>
+        <p class="meta">08 · 모바일 앱</p>
         <h3>walkytalky</h3>
         <p>산책 시간을 입력하면 현재 위치에서 왕복 산책 경로를 만들어 주는 모바일 앱.</p>
         <p class="stack">TypeScript · React Native</p>
@@ -125,9 +201,22 @@
       </div>
     </article>
 
+    <article class="project" data-name="dinnerpad" data-accent="#7a6a3d">
+      <div class="text">
+        <p class="meta">09 · Windows 앱</p>
+        <h3>dinnerpad</h3>
+        <p>인터넷 없이 쓰는 PC용 런치패드 사운드보드. 전역 단축키와 Windows 설치 파일 배포.</p>
+        <p class="stack">JavaScript · Windows</p>
+        <a class="go" href="https://github.com/10000sun/dinnerpad" target="_blank" rel="noopener">GitHub에서 보기 ↗</a>
+      </div>
+      <div class="scene pad" aria-hidden="true">
+        <div class="grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </article>
+
     <article class="project" data-name="napolitan-game" data-accent="#5d5d6a">
       <div class="text">
-        <p class="meta">05 · 웹 게임</p>
+        <p class="meta">10 · 웹 게임</p>
         <h3>napolitan-game</h3>
         <p>나폴리탄 괴담을 옮긴 웹 게임. 누구나 fork 해서 Cloudflare 무료 플랜으로 자기 방을 띄울 수 있습니다.</p>
         <p class="stack">JavaScript · Cloudflare</p>
@@ -143,7 +232,7 @@
 
     <article class="project" data-name="bike-accident" data-accent="#8a5d4d">
       <div class="text">
-        <p class="meta">06 · 2023 · 첫 공개 프로젝트</p>
+        <p class="meta">11 · 2023 · 첫 공개 프로젝트</p>
         <h3>bike-accident</h3>
         <p>공공데이터 API로 자전거 사고 다발 지역을 지역별로 보여주는 사이트.</p>
         <p class="stack">JavaScript · 공공데이터</p>
