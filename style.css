@@ -186,11 +186,6 @@ footer{max-width:1040px;margin:120px auto 0;padding:96px 28px 40px;border-top:1p
 .todo{font-size:.85rem;margin:4px 0}.todo.done{color:var(--sub);text-decoration:line-through}
 .dday{margin-top:10px;padding-top:10px;border-top:1px solid var(--line);font-size:.85rem;color:var(--sub)}.dday b{color:var(--accent);margin-left:6px}
 
-.court svg{width:100%;height:auto;max-height:200px}
-.floor{stroke:#ddd;stroke-width:3}.net{stroke:var(--ink);stroke-width:3}
-.arc{fill:none;stroke:#e4e4e7;stroke-dasharray:4 6}
-.ball{fill:var(--accent)}
-.score{display:flex;justify-content:space-between;font-size:.85rem;color:var(--sub);margin-top:8px}.score b{color:var(--ink);font-size:1.1rem}
 
 .sync{font-size:.8rem;color:var(--sub);margin-bottom:10px}
 .grade table{width:100%;border-collapse:collapse;font-size:.9rem;font-variant-numeric:tabular-nums}
