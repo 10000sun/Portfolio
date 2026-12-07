@@ -146,10 +146,14 @@ footer{max-width:1040px;margin:120px auto 0;padding:96px 28px 40px;border-top:1p
   .now{padding:4px 10px}.now-num{font-size:1.2rem}.now-name{font-size:.8rem}
   .pad .grid{grid-template-columns:repeat(4,44px);gap:8px}.pad i{height:44px}
 }
+/* 동작 줄이기(Windows '애니메이션 효과' 끔 등): 움직임·반복만 빼고 페이드와 색 변화는 유지 */
 @media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .reveal,.split span{opacity:1;transform:none}
-  .typing{width:auto}.route{stroke-dashoffset:0}
+  html{scroll-behavior:auto}
+  .reveal{transform:none}
+  @keyframes rise{from{opacity:0;transform:none}to{opacity:1;transform:none}}
+  @keyframes fadeUp{from{opacity:0;transform:none}to{opacity:1;transform:none}}
+  @keyframes flip{from{opacity:0}to{opacity:1}}
+  .scroll-hint,.caret,.pad.in i,.pet.in .paw,.pet.in .face,.dark.in .glitch{animation:none}
 }
 
 /* 추가 장면 */
@@ -194,4 +198,3 @@ footer{max-width:1040px;margin:120px auto 0;padding:96px 28px 40px;border-top:1p
 .grade td:last-child{color:var(--accent);font-weight:700}
 .grade.in tr{animation:fadeUp .4s var(--ease) both}.grade.in tr:nth-child(3){animation-delay:.2s}.grade.in tr:nth-child(4){animation-delay:.4s}
 .xls{margin-top:12px;font-size:.8rem;color:var(--sub)}
-@media (prefers-reduced-motion:reduce){.gauge i::after{transform:scaleX(var(--v))}}
