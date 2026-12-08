@@ -1,4 +1,4 @@
-# portfolio
+# Portfolio
 
 이우승 포트폴리오 리뉴얼 버전. 빌드 없이 `index.html`만 열면 됩니다(GitHub Pages 배포 가능).
 
