@@ -214,3 +214,6 @@ footer{max-width:1040px;margin:120px auto 0;padding:96px 28px 40px;border-top:1p
   .hero,.project{scroll-snap-align:start}
   .section-title+.project{scroll-margin-top:50px}
 }
+.lang{margin-left:20px;padding:4px 10px;border:1px solid var(--line);border-radius:99px;background:none;font:inherit;font-size:.8rem;color:var(--sub);cursor:pointer}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+@media (max-width:820px){.lang{margin-left:12px}}

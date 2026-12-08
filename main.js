@@ -26,7 +26,7 @@ const active = new IntersectionObserver(entries => entries.forEach(e => {
   current.classList.add('active');
   root.style.setProperty('--accent', current.dataset.accent);
   num.textContent = String(projects.indexOf(current) + 1).padStart(2, '0');
-  name.textContent = current.dataset.name;
+  name.textContent = current.querySelector('h3').firstChild.textContent.trim();
   now.classList.remove('flip'); void now.offsetWidth; now.classList.add('flip');
 }), { rootMargin: '-45% 0px -45% 0px' });
 projects.forEach(p => active.observe(p));
@@ -72,3 +72,18 @@ addEventListener('keydown', e => {
   e.preventDefault();
   if (!lock) go(dir);
 });
+
+// 한국어 / English 전환: data-en 이 붙은 요소만 바꿈 (장면 목업은 실제 화면이라 한국어 유지)
+const i18n = [...document.querySelectorAll('[data-en]')];
+i18n.forEach(el => { el.dataset.ko = el.innerHTML; });
+const langBtn = document.querySelector('.lang');
+const setLang = lang => {
+  i18n.forEach(el => { el.innerHTML = lang === 'en' ? el.dataset.en : el.dataset.ko; });
+  root.lang = lang;
+  langBtn.textContent = lang === 'en' ? 'KO' : 'EN';
+  if (current) name.textContent = current.querySelector('h3').firstChild.textContent.trim();
+  try { localStorage.setItem('lang', lang); } catch {}
+};
+langBtn.addEventListener('click', () => setLang(root.lang === 'en' ? 'ko' : 'en'));
+const saved = new URLSearchParams(location.search).get('lang') || (() => { try { return localStorage.getItem('lang'); } catch { return null; } })();
+if (saved === 'en' || (!saved && !navigator.language.startsWith('ko'))) setLang('en');
