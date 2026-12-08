@@ -42,3 +42,33 @@ const onScroll = () => {
 };
 addEventListener('scroll', onScroll, { passive: true });
 onScroll();
+
+// PC: 휠·키 한 번에 한 화면씩 이동 (휴대폰·태블릿 세로는 자유 스크롤)
+const pages = [document.querySelector('.hero'), ...projects, document.querySelector('footer')];
+const desktop = matchMedia('(min-width: 821px)');
+let lock = false;
+const currentPage = () => {
+  // 화면 위쪽 1/3 지점을 지난 마지막 페이지가 현재
+  if (scrollY + innerHeight >= root.scrollHeight - 2) return pages.length - 1; // 맨 아래면 연락처
+  let i = 0;
+  pages.forEach((p, k) => { if (p.getBoundingClientRect().top <= innerHeight / 3) i = k; });
+  return i;
+};
+const go = dir => {
+  const next = Math.max(0, Math.min(pages.length - 1, currentPage() + dir));
+  lock = true;
+  pages[next].scrollIntoView({ behavior: 'smooth', block: next === pages.length - 1 ? 'end' : 'start' });
+  setTimeout(() => { lock = false; }, 800);
+};
+addEventListener('wheel', e => {
+  if (!desktop.matches || e.ctrlKey || Math.abs(e.deltaY) < 4) return;
+  e.preventDefault();
+  if (!lock) go(e.deltaY > 0 ? 1 : -1);
+}, { passive: false });
+addEventListener('keydown', e => {
+  if (!desktop.matches || e.target.closest('input,textarea')) return;
+  const dir = { ArrowDown: 1, PageDown: 1, ' ': e.shiftKey ? -1 : 1, ArrowUp: -1, PageUp: -1 }[e.key];
+  if (!dir) return;
+  e.preventDefault();
+  if (!lock) go(dir);
+});

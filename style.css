@@ -198,3 +198,12 @@ footer{max-width:1040px;margin:120px auto 0;padding:96px 28px 40px;border-top:1p
 .grade td:last-child{color:var(--accent);font-weight:700}
 .grade.in tr{animation:fadeUp .4s var(--ease) both}.grade.in tr:nth-child(3){animation-delay:.2s}.grade.in tr:nth-child(4){animation-delay:.4s}
 .xls{margin-top:12px;font-size:.8rem;color:var(--sub)}
+
+/* PC: 한 번 스크롤에 한 화면씩 (휴대폰은 내용이 길어 자유 스크롤 유지) */
+@media (min-width:821px){
+  html{scroll-padding-top:57px}
+  .hero{min-height:calc(100svh - 57px);padding-top:40px}
+  .project{min-height:calc(100svh - 57px);padding:24px 0}
+  .section-title{margin:0;padding-top:24px}
+  .section-title+.project{scroll-margin-top:62px;min-height:calc(100svh - 119px)}
+}
