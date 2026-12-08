@@ -49,12 +49,12 @@
       <div class="text">
         <p class="meta" data-en="01 · Live">01 · 운영 중</p>
         <h3 data-en="Maribot &lt;small&gt;Discord bot&lt;/small&gt;">마리봇 <small>디스코드 봇</small></h3>
-        <p data-en="An economy bot (wallet, transfers, stocks, lottery) running 24/7 on a Discord server. 231 commands (55 top-level) are guarded by 5,265 tests, with save safeguards on every path where money moves. I also built a modular bot framework on the same structure.">디스코드 서버에서 24시간 돌아가는 경제 봇(지갑·송금·주식·복권). 명령 231개(최상위 55개)를 테스트 5,265개가 지키고, 돈이 오가는 경로마다 저장 안전장치를 붙였습니다. 같은 구조를 모듈 단위로 정리한 봇 프레임워크도 만들었습니다.</p>
-        <p class="stack">Python · discord.py · pytest</p>
+        <p data-en="A bot running 24/7 in the Discord community “Evas”. It runs 231 commands, from economy features (wallet, transfers, shop, stocks, lottery) to camp taxes, birthdays, a wiki, mini-games and AI chat. About 5,900 tests guard every path where money moves and every structure that could break silently. I also published a public excerpt and built a modular bot framework where features are picked per server.">디스코드 커뮤니티 ‘에바스’에서 24시간 돌아가는 봇. 지갑·송금·상점·주식·복권 같은 경제 기능부터 캠프 세금, 생일·위키·미니게임·AI 대화까지 명령 231개를 운영합니다. 테스트 5,900여 개가 돈이 오가는 경로와 ‘에러 없이 조용히 망가지는’ 구조를 감시합니다. 공개용 발췌본과, 기능을 골라 담는 모듈형 봇 프레임워크도 따로 만들었습니다.</p>
+        <p class="stack">Python · discord.py · SQLite · pytest</p>
         <p class="go-list">
           <a class="go" href="https://github.com/10000sun/maribot-core" target="_blank" rel="noopener" data-en="Code sample ↗">코드 예시 ↗</a>
         </p>
-        <p class="note" data-en="The module framework (bot-module) is private.">모듈 프레임워크(bot-module)는 비공개입니다.</p>
+        <p class="note" data-en="The excerpt is public; the main repo and the module framework (bot-module) are private.">발췌본은 공개, 본 저장소와 모듈 프레임워크(bot-module)는 비공개입니다.</p>
       </div>
       <div class="scene chat" aria-hidden="true">
         <p class="msg user"><b>우승</b>/송금 @마리 5,000</p>
@@ -65,18 +65,18 @@
         <div class="msg bot"><b>마리봇</b>
           <div class="embed"><strong>매수 체결</strong><span>마리전자 3주 · ₩8,700</span></div>
         </div>
-        <p class="pass">✓ 5,265 passed · 저장 실패 시 되돌림 테스트 포함</p>
+        <p class="pass">✓ 5,937 passed · 저장 실패 시 되돌림 테스트 포함</p>
         <p class="mods">모듈 <span>경제</span><span>레벨</span><span>음악</span><span>로그</span></p>
       </div>
     </article>
 
     <article class="project" data-name="캘모니스" data-accent="#4d6a8a">
       <div class="text">
-        <p class="meta" data-en="02 · Web · Android">02 · 웹 · Android</p>
+        <p class="meta" data-en="02 · Android">02 · Android</p>
         <h3 data-en="Calmonis">캘모니스 <small>calmonis</small></h3>
-        <p data-en="A calendar and notes app you use alone, then share with a 6-digit code when needed. Personal events stay on your phone with no login; each shared space keeps its own events, notes, categories and activity log. A web app and Android app with server backup and notifications.">혼자 쓰다가 필요할 때 6자리 코드로 함께 쓰는 캘린더와 메모. 개인 일정은 로그인 없이 폰 안에만 저장하고, 협업마다 공동 일정·메모·분류·활동 기록을 따로 공유합니다. 서버 백업과 알림까지 갖춘 웹앱이자 안드로이드 앱입니다.</p>
-        <p class="stack">Python · FastAPI · Capacitor · Docker</p>
-        <p class="note" data-en="Private source · demo available on request.">소스 비공개 · 문의 시 시연해 드립니다.</p>
+        <p data-en="A calendar and notes Android app you use alone, then share with a 6-digit code when needed. Personal events and notes stay on the phone with no login; the server is used only for collaboration, login, backup and real-time co-editing. Includes Google/Kakao/Naver login, per-space roles, push notifications, ads and an in-app purchase to remove them.">혼자 쓰다가 필요할 때 6자리 코드로 함께 쓰는 캘린더·메모 안드로이드 앱. 개인 일정과 메모는 로그인 없이 폰 안에만 저장하고, 서버는 협업·로그인·백업·실시간 공동 편집에만 씁니다. 구글·카카오·네이버 로그인, 협업별 권한, 푸시 알림, 광고와 인앱 결제(광고 제거)까지 갖췄습니다.</p>
+        <p class="stack">JavaScript · Capacitor · Python · FastAPI · WebSocket · Docker</p>
+        <p class="note" data-en="Private source · deployed on AWS Lightsail">소스 비공개 · AWS Lightsail에 배포</p>
       </div>
       <div class="scene cal" aria-hidden="true">
         <p class="cal-head"><b>12월</b><span class="mode">내 일정 · 협업: 스터디</span></p>
@@ -92,17 +92,17 @@
     <article class="project" data-name="에바 수능 채점기" data-accent="#6a5d8a">
       <div class="text">
         <p class="meta" data-en="03 · Web · Cloudflare">03 · 웹 · Cloudflare</p>
-        <h3 data-en="Eva CSAT Grader">에바 수능 채점기</h3>
-        <p data-en="A grading web app for the Korean college entrance exam (CSAT): enter answers to score them instantly, and everyone who visits sees the same shared data. Runs on Cloudflare Workers and D1 with no login, with Excel export.">답을 입력하면 바로 채점하고, 접속한 모든 사람이 같은 데이터를 보는 수능 채점 웹앱. 로그인 없이 Cloudflare Workers와 D1로 동작하고 엑셀로 내보낼 수 있습니다.</p>
+        <h3 data-en="Eva Exam Grader">에바 수능 채점기</h3>
+        <p data-en="A grading web app for “Eva Suneung”, the Evas community’s own exam. It grades six subjects (multiple choice, multi-select, short answer with alternate answers, and essays), calculates standard scores, percentiles, grades and rankings, and exports to Excel. No login; everyone sees the same shared data.">에바스 커뮤니티의 자체 시험 ‘에바 수능’ 채점 웹앱. 역사·콘텐츠·캠프 등 6과목의 객관식·복수선택·단답(복수 인정 답)·서술형을 채점하고, 표준점수·백분위·등급·순위를 계산해 엑셀로 내보냅니다. 로그인 없이 접속한 모두가 같은 데이터를 봅니다.</p>
         <p class="stack">JavaScript · Cloudflare Workers · D1</p>
         <p class="go-list">
           <a class="go" href="https://github.com/10000sun/grading-program" target="_blank" rel="noopener">GitHub에서 보기 ↗</a>
         </p>
       </div>
       <div class="scene grade" aria-hidden="true">
-        <p class="sync">🟢 서버 연동</p>
-        <table><tr><th>과목</th><th>원점수</th><th>등급</th></tr>
-          <tr><td>국어</td><td>92</td><td>1</td></tr><tr><td>수학</td><td>84</td><td>2</td></tr><tr><td>영어</td><td>91</td><td>1</td></tr></table>
+        <p class="sync">🟢 서버 연동 · 응시자 42명</p>
+        <table><tr><th>과목</th><th>원점수</th><th>표준점수</th><th>등급</th></tr>
+          <tr><td>역사</td><td>58</td><td>131</td><td>1</td></tr><tr><td>콘텐츠</td><td>44</td><td>118</td><td>2</td></tr><tr><td>캠프</td><td>39</td><td>109</td><td>3</td></tr></table>
         <p class="xls">⬇ 엑셀로 내보내기</p>
       </div>
     </article>
@@ -112,9 +112,9 @@
     <article class="project" data-name="petpet" data-accent="#8a5d6a">
       <div class="text">
         <p class="meta" data-en="04 · Android · Toss mini-app">04 · Android · 토스 미니앱</p>
-        <h3>petpet</h3>
-        <p data-en="Two takes on “petting”. In the Android app, tapping a home-screen icon in petpet mode plays a petting-hand animation instead of opening the app; the Toss mini-app is a game where you pet a cat to earn coins for treats, hats and backgrounds. Includes in-app purchases, ads and a leaderboard.">“쓰다듬기”를 두 가지로 만들었습니다. 안드로이드 앱은 petpet 모드에서 홈 화면 앱 아이콘을 누르면 손이 쓰다듬는 애니메이션이 나오고, 토스 미니앱은 고양이를 쓰다듬어 코인을 모아 간식·모자·배경을 사 키우는 게임입니다. 인앱 결제·광고·리더보드까지 붙였습니다.</p>
-        <p class="stack" data-en="Kotlin · Accessibility Service · AdMob · JavaScript (Apps in Toss)">Kotlin · 접근성 서비스 · AdMob · JavaScript(앱인토스)</p>
+        <h3 data-en="petpet">petpet</h3>
+        <p data-en="Two takes on “petting”. In the Android app, tapping a home-screen icon in petpet mode plays a petting-hand animation instead of opening the app (an accessibility-service overlay). The Toss mini-app is a game where you pet a cat to earn coins for treats, hats and backgrounds.">‘쓰다듬기’를 두 가지로 만들었습니다. 안드로이드 앱은 petpet 모드에서 홈 화면 앱 아이콘을 누르면 앱 대신 손이 쓰다듬는 애니메이션이 나오고(접근성 서비스 오버레이), 토스 미니앱은 고양이를 쓰다듬어 모은 코인으로 간식·모자·배경을 사 키우는 게임입니다.</p>
+        <p class="stack">Kotlin · Accessibility Service · AdMob · Play Billing · JavaScript(앱인토스)</p>
         <p class="go-list">
           <a class="go" href="https://github.com/10000sun/petpetapp" target="_blank" rel="noopener" data-en="Android app ↗">안드로이드 앱 ↗</a>
           <a class="go" href="https://github.com/10000sun/petpetcattoss" target="_blank" rel="noopener" data-en="Toss mini-app ↗">토스 미니앱 ↗</a>
@@ -132,7 +132,7 @@
       <div class="text">
         <p class="meta" data-en="05 · Mobile web app (PWA)">05 · 모바일 웹앱(PWA)</p>
         <h3 data-en="EasyCal">이지캘 <small>easycal</small></h3>
-        <p data-en="A mobile web app that turns a Naver booking share link into a calendar event. Preview before saving, no duplicate bookings, and it syncs to your phone calendar through an iCal subscription. No login; each device keeps its own data.">네이버 예약 공유 링크를 붙여넣으면 일정으로 바꿔 주는 모바일 웹앱. 미리보기 후 저장하고, 같은 예약은 중복 저장하지 않으며, 폰 캘린더에는 iCal 구독 주소로 연결됩니다. 로그인 없이 기기마다 따로 관리합니다.</p>
+        <p data-en="A mobile web app that turns a Naver booking share link into a calendar event. Preview before saving, no duplicate bookings, and it syncs to your phone calendar through an iCal subscription. No login; each device keeps its own data. Deployed alongside the Calmonis server.">네이버 예약 공유 링크를 붙여넣으면 일정으로 바꿔 주는 모바일 웹앱. 미리보기 후 저장하고 같은 예약은 한 번만 저장하며, 폰 캘린더에는 iCal 구독 주소로 연결됩니다. 로그인 없이 기기마다 따로 관리하고, 캘모니스 서버에 함께 배포했습니다.</p>
         <p class="stack">Python · FastAPI · PWA · iCal</p>
         <a class="go" href="https://github.com/10000sun/easycal" target="_blank" rel="noopener" data-en="View on GitHub ↗">GitHub에서 보기 ↗</a>
       </div>
@@ -148,10 +148,10 @@
 
     <article class="project" data-name="에바스 메모·캘린더" data-accent="#8a6a4d">
       <div class="text">
-        <p class="meta" data-en="06 · Two team tools">06 · 팀 도구 2종</p>
+        <p class="meta" data-en="06 · Two community tools">06 · 커뮤니티 도구 2종</p>
         <h3 data-en="Evas Memo &amp; Calendar">에바스 메모·캘린더</h3>
-        <p data-en="Notes and a calendar for a team. The notes app supports real-time co-editing (Markdown, folders, @tags); the calendar has Discord login, color-coded categories and web-based edit permissions, and the two apps are linked.">팀이 함께 쓰는 메모와 캘린더. 메모는 여러 명이 동시에 고치는 실시간 공동 편집(마크다운·폴더·@ 태그), 캘린더는 디스코드 로그인과 범주별 색, 웹에서 편집 권한을 관리하며 두 앱이 서로 연동됩니다.</p>
-        <p class="stack">Python · FastAPI · Discord OAuth</p>
+        <p data-en="Notes and calendar web apps shared by the Evas community. The notes app has real-time co-editing (Markdown, folders, @tags) and an admin-only tab; the calendar has color-coded categories and edit permissions. Both use Discord login and are linked to each other.">에바스 커뮤니티가 함께 쓰는 메모와 캘린더 웹앱. 메모는 실시간 공동 편집(마크다운·폴더·@ 태그)과 관리자 전용 탭, 캘린더는 범주별 색과 편집 권한 관리를 지원하고, 둘 다 디스코드로 로그인하며 서로 연동됩니다.</p>
+        <p class="stack">Python · FastAPI · WebSocket · Discord OAuth</p>
         <a class="go" href="https://github.com/10000sun/evas-memo" target="_blank" rel="noopener" data-en="Memo code ↗">메모 코드 ↗</a>
         <p class="note" data-en="The calendar source is private.">캘린더 소스는 비공개입니다.</p>
       </div>
@@ -171,7 +171,7 @@
       <div class="text">
         <p class="meta" data-en="07 · Android">07 · Android</p>
         <h3 data-en="Todo-Day Calendar">투두데이 캘린더</h3>
-        <p data-en="A calendar, daily to-dos and D-day countdowns in one app. Supports repeating events, timed reminders, two home-screen widgets and a pinned lock-screen notification, and shows Korean public holidays automatically.">달력과 일별 할 일, D-day를 한 앱에. 반복 일정과 정시 알림, 홈 화면 위젯 2종과 잠금화면 고정 알림을 지원하고 한국 공휴일을 자동으로 받아 표시합니다.</p>
+        <p data-en="A calendar, daily to-dos and D-day countdowns in one app. Repeating events, timed reminders, two home-screen widgets, a pinned lock-screen notification, Korean public holidays and an automatic backup that survives reinstalling. APKs ship through GitHub Releases.">달력과 일별 할 일, D-day를 한 앱에. 반복 일정과 정시 알림, 홈 화면 위젯 2종과 잠금화면 고정 알림, 한국 공휴일 자동 표시, 재설치해도 살아나는 자동 백업을 지원하고 GitHub Release로 APK를 배포합니다.</p>
         <p class="stack">Kotlin · Jetpack Compose · Room</p>
         <p class="go-list">
           <a class="go" href="https://github.com/10000sun/todo-day-calendar" target="_blank" rel="noopener">GitHub에서 보기 ↗</a>
@@ -187,9 +187,9 @@
     <article class="project" data-name="dinnerpad" data-accent="#7a6a3d">
       <div class="text">
         <p class="meta" data-en="08 · Windows app">08 · Windows 앱</p>
-        <h3>dinnerpad</h3>
-        <p data-en="An offline launchpad soundboard for PC, with global hotkeys and a Windows installer.">인터넷 없이 쓰는 PC용 런치패드 사운드보드. 전역 단축키와 Windows 설치 파일 배포.</p>
-        <p class="stack">JavaScript · Windows</p>
+        <h3 data-en="dinnerpad">dinnerpad</h3>
+        <p data-en="An offline launchpad soundboard for PC. Play sounds from a 5×5 pad or global hotkeys to any output device, optionally mixed with your microphone. Ships as installer and portable builds.">인터넷 없이 쓰는 PC용 런치패드 사운드보드. 5×5 패드나 전역 단축키로 사운드를 원하는 출력 장치에 재생하고, 내 마이크를 섞어 보낼 수도 있습니다. 설치형·포터블 실행 파일로 배포합니다.</p>
+        <p class="stack">JavaScript · Electron</p>
         <p class="go-list">
           <a class="go" href="https://github.com/10000sun/dinnerpad/releases" target="_blank" rel="noopener" data-en="Download installer ↗">설치 파일 받기 ↗</a>
           <a class="go" href="https://github.com/10000sun/dinnerpad" target="_blank" rel="noopener" data-en="GitHub ↗">GitHub ↗</a>
@@ -202,10 +202,10 @@
 
     <article class="project" data-name="walkytalky" data-accent="#3d7a6a">
       <div class="text">
-        <p class="meta" data-en="09 · Mobile app">09 · 모바일 앱</p>
-        <h3>walkytalky</h3>
-        <p data-en="Enter how long you want to walk, and it plans a round-trip route from where you are.">산책 시간을 입력하면 현재 위치에서 왕복 산책 경로를 만들어 주는 모바일 앱.</p>
-        <p class="stack">TypeScript · React Native</p>
+        <p class="meta" data-en="09 · Android">09 · Android</p>
+        <h3 data-en="walkytalky">walkytalky</h3>
+        <p data-en="Enter how long you want to walk, and it draws a round-trip route from where you are. Real walking paths come from Kakao’s walking directions API and are shown on Naver Map.">산책 시간을 입력하면 현재 위치에서 출발해 같은 길로 돌아오는 왕복 산책 경로를 지도에 그려 주는 앱. 카카오 도보 길찾기로 실제 걷는 길을 받아 네이버 지도에 표시합니다.</p>
+        <p class="stack">TypeScript · React Native(Expo) · 네이버 지도 · 카카오 API</p>
         <a class="go" href="https://github.com/10000sun/walkytalky" target="_blank" rel="noopener" data-en="View on GitHub ↗">GitHub에서 보기 ↗</a>
       </div>
       <div class="scene phone" aria-hidden="true">
@@ -221,25 +221,26 @@
     <article class="project" data-name="napolitan-game" data-accent="#5d5d6a">
       <div class="text">
         <p class="meta" data-en="10 · Web game">10 · 웹 게임</p>
-        <h3>napolitan-game</h3>
-        <p data-en="A web game based on “Napolitan” rule-based horror stories. Anyone can fork it and host their own room on Cloudflare’s free plan.">나폴리탄 괴담을 옮긴 웹 게임. 누구나 fork 해서 Cloudflare 무료 플랜으로 자기 방을 띄울 수 있습니다.</p>
-        <p class="stack">JavaScript · Cloudflare</p>
+        <h3 data-en="Irreversible &lt;small&gt;napolitan-game&lt;/small&gt;">돌이킬 수 없는 <small>napolitan-game</small></h3>
+        <p data-en="A web game adapted from the Korean “Napolitan” horror story “Irreversible”. Whoever escapes the room may write one line in the guestbook, and AI turns it into a game rule that happens in the next player’s maze. Duplicate or contradicting lines are ignored, and targeted or hateful lines are swallowed by the game itself. Anyone can fork it to host a room for their own community.">나폴리탄 괴담 「돌이킬 수 없는」을 옮긴 웹 게임. 방을 빠져나온 사람이 방명록에 한 줄을 남기면, AI가 그 글을 게임 규칙으로 바꿔 다음 사람의 미로에 그대로 일어나게 합니다. 겹치거나 반대되는 글은 반영하지 않고, 저격·혐오 글은 게임 속 연출로 삼켜 버립니다. 누구나 fork 해서 자기 공동체용 방을 띄울 수 있습니다.</p>
+        <p class="stack">JavaScript · Cloudflare Workers · D1 · Gemini</p>
         <a class="go" href="https://github.com/10000sun/napolitan-game" target="_blank" rel="noopener" data-en="View on GitHub ↗">GitHub에서 보기 ↗</a>
       </div>
       <div class="scene dark" aria-hidden="true">
-        <p class="rule">근무 수칙</p>
-        <p>1. 밤 11시 이후 2층에 올라가지 마십시오.</p>
-        <p>2. 누군가 이름을 부르면 대답하지 마십시오.</p>
-        <p class="glitch">3. 3번 수칙은 존재하지 않습니다.</p>
+        <p class="rule">방명록</p>
+        <p>“미로 같은 게 있으면 좋겠다” <span class="ok">→ 반영됨 · 미로</span></p>
+        <p>“복도에 TV가 켜져 있었으면” <span class="ok">→ 묘사로 반영</span></p>
+        <p>“출구가 바로 보였으면” <span class="no">→ 앞의 글과 반대 · 반영 안 됨</span></p>
+        <p class="glitch">쓰자마자 글자가 종이 속으로 가라앉아 사라졌다.</p>
       </div>
     </article>
 
     <article class="project" data-name="bike-accident" data-accent="#8a5d4d">
       <div class="text">
         <p class="meta" data-en="11 · 2023 · First public project">11 · 2023 · 첫 공개 프로젝트</p>
-        <h3>bike-accident</h3>
-        <p data-en="A site that maps bicycle accident hotspots by region using a public data API.">공공데이터 API로 자전거 사고 다발 지역을 지역별로 보여주는 사이트.</p>
-        <p class="stack" data-en="JavaScript · Public data API">JavaScript · 공공데이터</p>
+        <h3 data-en="bike-accident">bike-accident</h3>
+        <p data-en="Started after a friend was hospitalized by a bike accident: a site showing bicycle accident hotspots by region. Public data is fetched with GitHub Actions and served as static files.">자전거 사고로 입원한 친구를 계기로 만든, 자전거 사고 다발 지역을 지역별로 보여주는 사이트. 공공데이터포털 자료를 GitHub Actions로 받아 정적 파일로 제공합니다.</p>
+        <p class="stack">JavaScript · 공공데이터 API · GitHub Actions</p>
         <a class="go" href="https://10000sun.github.io/bike-accident" target="_blank" rel="noopener" data-en="Visit site ↗">사이트 보기 ↗</a>
       </div>
       <div class="scene shot" aria-hidden="true">
