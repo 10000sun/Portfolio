@@ -80,7 +80,8 @@ const langBtn = document.querySelector('.lang');
 const setLang = lang => {
   i18n.forEach(el => { el.innerHTML = lang === 'en' ? el.dataset.en : el.dataset.ko; });
   root.lang = lang;
-  langBtn.textContent = lang === 'en' ? 'KO' : 'EN';
+  langBtn.querySelector('.ko').classList.toggle('on', lang !== 'en');
+  langBtn.querySelector('.en').classList.toggle('on', lang === 'en');
   if (current) name.textContent = current.querySelector('h3').firstChild.textContent.trim();
   try { localStorage.setItem('lang', lang); } catch {}
 };
