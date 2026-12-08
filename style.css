@@ -207,3 +207,10 @@ footer{max-width:1040px;margin:120px auto 0;padding:96px 28px 40px;border-top:1p
   .section-title{margin:0;padding-top:24px}
   .section-title+.project{scroll-margin-top:62px;min-height:calc(100svh - 119px)}
 }
+
+/* 휴대폰: 자유 스크롤 + 멈추면 가까운 프로젝트 시작점에 살짝 맞춤 */
+@media (max-width:820px){
+  html{scroll-snap-type:y proximity;scroll-padding-top:57px}
+  .hero,.project{scroll-snap-align:start}
+  .section-title+.project{scroll-margin-top:50px}
+}
